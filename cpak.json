@@ -4,7 +4,7 @@
   "name": "GitHub Desktop",
   "description": "Manage GitHub repositories from the desktop.",
   "version": "3.4.13-linux1",
-  "image": "ghcr.io/containerpak/github-desktop@sha256:20e2382749e51d891e7bdb84630d079e07a81b4384bbc4e1c2c135a869029fc4",
+  "image": "ghcr.io/containerpak/github-desktop@sha256:88846b019a33d39b686fecf6ca6b228b52cdb552672b282566ef3f1e1c545798",
   "binaries": [
     "/usr/bin/github-desktop"
   ],
